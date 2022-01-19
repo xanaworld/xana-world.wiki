@@ -28,6 +28,6 @@ XANA is coming with exciting updates to allow users to truly enjoy the metaverse
 
 
 Please visit for more info: 
-Click here 👇
+Click here 👉
           **[XANA](https://linktr.ee/XANAMetaverse)**
 & For twitter update click **[XANA Twitter](https://twitter.com/XANAMetaverse)** 
